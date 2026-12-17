@@ -1,15 +1,20 @@
 ![Ayman Azad · Operations and analytics](assets/portfolio.svg)
 
-As a mobile patrol supervisor, I adjust routes when urgent calls come in and report what changed at the end of each shift. That experience shapes the tools I build for scheduling, shipment tracking and customer service.
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/ayman-azad-analytics/)**
+I supervise mobile patrol shifts and build tools for scheduling, logistics and data analysis. I earned my mathematics degree at Memorial University of Newfoundland.
 
 ## Selected projects
 
-| Project | What I worked on |
+| Project | Highlights |
 | :--- | :--- |
-| **[BD Express Cargo](https://github.com/aymanazad600/bd-express-cargo-case-study)** <br> C# · .NET · SQLite | Built a Windows app for a Canada–Bangladesh courier. [Follow one booking across two boxes](https://github.com/aymanazad600/bd-express-cargo-case-study#follow-a-booking) to see why the receipt and packing list show different quantities. |
-| **[Workforce scheduling](https://github.com/aymanazad600/Optimization-Workforce-Scheduling-System)** <br> Python · OR-Tools | Scheduled 60 people across four sites in a two-week simulation. [Compare the schedules](https://github.com/aymanazad600/Optimization-Workforce-Scheduling-System#results) to see how all 452 assignments stayed covered while overtime fell from four hours to zero. |
-| **[Bank customer churn](https://github.com/aymanazad600/bank-customer-churn-risk-analysis)** <br> SQL · Power BI | Analysed 115,640 records to identify where a retention team could start. [Explore the findings](https://github.com/aymanazad600/bank-customer-churn-risk-analysis#findings) by complaint count and product use. |
+| **[BD Express Cargo](https://github.com/aymanazad600/bd-express-cargo-case-study)** | A Windows app that traces one booking across multiple boxes. [Follow a shipment](https://github.com/aymanazad600/bd-express-cargo-case-study#follow-a-booking) from Toronto to Dhaka. |
+| **[Workforce scheduling](https://github.com/aymanazad600/Optimization-Workforce-Scheduling-System)** | Both simulated rosters filled all 452 assignments. [Compare the results](https://github.com/aymanazad600/Optimization-Workforce-Scheduling-System#results) to see why three employees still needed an extra shift. |
+| **[Bank customer churn](https://github.com/aymanazad600/bank-customer-churn-risk-analysis)** | The group with the highest churn rate accounted for only one in five departures. [See the breakdown](https://github.com/aymanazad600/bank-customer-churn-risk-analysis#why-the-ranking-changes) across 115,640 customers. |
+| **[Kaggle dataset selector](https://github.com/aymanazad600/Dynamic-Website-Scraper)** | I used Python to compare the columns and labels of [20 candidate datasets](https://github.com/aymanazad600/Dynamic-Website-Scraper#the-comparison) in Excel. |
 
-I also built a [Kaggle dataset comparison tool](https://github.com/aymanazad600/Dynamic-Website-Scraper) that turns search results into a sortable Excel workbook. My [probability study](https://github.com/aymanazad600/Project_1_Probability-model-for-discrete-randomized-outcome) explores how much data you need before an average becomes reliable.
+## Academic work
+
+**[Convergence to Expected Value in Repeated Trials](https://github.com/aymanazad600/Project_1_Probability-model-for-discrete-randomized-outcome)** · MATH 3030
+
+In a fair coin simulation, moving from 100 flips to 400 halves the uncertainty in the estimated proportion of heads. [Read the paper](https://github.com/aymanazad600/Project_1_Probability-model-for-discrete-randomized-outcome/blob/main/Project_1.pdf)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/ayman-azad-analytics/)
