@@ -1,6 +1,6 @@
 ![Ayman Azad · Operations and analytics](assets/portfolio.svg)
 
-I supervise mobile patrol shifts and build tools for scheduling, logistics and data analysis. I earned my mathematics degree at Memorial University of Newfoundland.
+I hold a degree in mathematics from Memorial University of Newfoundland. I supervise mobile patrol shifts and develop software for workforce scheduling, logistics and data analysis.
 
 ## Selected projects
 
