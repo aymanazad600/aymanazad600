@@ -15,6 +15,10 @@ The same approach also works with supplier quotes. [Compare prices including del
 
 ## Academic work
 
+**[How We Are All Related](https://github.com/aymanazad600/common-ancestry)** · MATH 2030/2130
+
+How many generations does it take for six people to share an ancestor? I simulated 10,000 family trees in Python to see when their branches overlap. [Trace a family tree](https://aymanazad600.github.io/common-ancestry/) and see why some family lines disappear.
+
 **[Convergence to Expected Value in Repeated Trials](https://github.com/aymanazad600/Project_1_Probability-model-for-discrete-randomized-outcome)** · MATH 3030
 
 A fair coin has an equal chance of landing heads or tails. How often do 100 flips actually come close to 50 heads? I simulated repeated trials to see how much the results varied as the number of flips grew. [Read the paper](https://github.com/aymanazad600/Project_1_Probability-model-for-discrete-randomized-outcome/blob/main/Project_1.pdf).
