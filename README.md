@@ -1,6 +1,6 @@
-![Ayman Azad · Mathematics, programming and data analysis](assets/portfolio.svg)
+![Ayman Azad](assets/portfolio.svg)
 
-I hold a degree in mathematics from Memorial University of Newfoundland. I apply mathematics, programming and data analysis to solve real-world problems.
+I start with a question someone needs to answer, then build a tool or analyze the data to help them decide what to do next.
 
 ## Selected projects
 
