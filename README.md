@@ -1,6 +1,6 @@
 ![Ayman Azad · Operations and analytics](assets/portfolio.svg)
 
-I hold a degree in mathematics from Memorial University of Newfoundland. I use mathematical modeling and data analysis to solve practical problems, from scheduling staff across multiple sites to comparing shipping costs.
+I hold a degree in mathematics from Memorial University of Newfoundland. I apply mathematics, programming and data analysis to solve real-world problems.
 
 ## Selected projects
 
